@@ -1,0 +1,26 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+backend/.env
+frontend/.env.local
+
+# OS files
+.DS_Store
+
+# Next.js
+.next/
+
+# Optional npm cache directory
+.npm
+
+# Vscode
+.vscode/
+
+# Docker
+docker-compose.override.yml
